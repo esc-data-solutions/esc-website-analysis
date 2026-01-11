@@ -1,0 +1,20 @@
+# Copy this file to terraform.tfvars and fill in your values
+# DO NOT commit terraform.tfvars to version control
+
+aws_region = "us-east-1"
+environment = "prod"
+project_name = "esc-analytics"
+s3_bucket_name = "esc-analytics-data"
+ga_secret_name = "ga-service-account-key"
+ga4_property_id = "YOUR_GA4_PROPERTY_ID"
+
+# Lambda configuration
+lambda_extractor_timeout = 300
+lambda_extractor_memory = 512
+lambda_transformer_timeout = 300
+lambda_transformer_memory = 1024
+
+# Lambda zip file paths (set these after building the packages)
+lambda_extractor_zip_path = "../lambda/extractor/deployment.zip"
+lambda_transformer_zip_path = "../lambda/transformer/deployment.zip"
+

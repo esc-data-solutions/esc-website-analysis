@@ -1,0 +1,14 @@
+# Terraform Backend Configuration
+# Copy this file to backend.tf and update with your values
+# DO NOT commit backend.tf to version control (it should be in .gitignore)
+
+terraform {
+  backend "s3" {
+    bucket         = "esc-analytics-terraform-state"  # Change to your unique bucket name
+    key            = "terraform.tfstate"
+    region         = "us-east-1"  # Change to your preferred region
+    encrypt        = true
+    dynamodb_table = "terraform-state-lock"  # Change to your DynamoDB table name
+  }
+}
+
