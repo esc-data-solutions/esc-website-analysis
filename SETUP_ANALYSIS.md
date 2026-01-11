@@ -235,3 +235,4 @@ terraform {
 - Terraform backend is **essential** for team collaboration
 - Glue setup will **complete** the data catalog integration mentioned in your docs
 
+
